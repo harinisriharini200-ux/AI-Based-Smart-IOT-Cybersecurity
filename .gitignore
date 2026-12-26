@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+config.json
+*.db
+*.db-wal
+*.db-shm
+*.joblib
+.env
+*.pyc
